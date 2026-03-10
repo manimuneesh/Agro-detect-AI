@@ -1,0 +1,103 @@
+﻿plantwise-scan-main
+Γö£ΓöÇΓöÇ README.md
+Γö£ΓöÇΓöÇ build_error.txt
+Γö£ΓöÇΓöÇ bun.lock
+Γö£ΓöÇΓöÇ bun.lockb
+Γö£ΓöÇΓöÇ components.json
+Γö£ΓöÇΓöÇ eslint.config.js
+Γö£ΓöÇΓöÇ index.html
+Γö£ΓöÇΓöÇ package-lock.json
+Γö£ΓöÇΓöÇ package.json
+Γö£ΓöÇΓöÇ playwright-fixture.ts
+Γö£ΓöÇΓöÇ playwright.config.ts
+Γö£ΓöÇΓöÇ postcss.config.js
+Γö£ΓöÇΓöÇ project_structure.txt
+Γö£ΓöÇΓöÇ project_structure_utf8.txt
+Γö£ΓöÇΓöÇ public
+Γöé   Γö£ΓöÇΓöÇ favicon.ico
+Γöé   Γö£ΓöÇΓöÇ placeholder.svg
+Γöé   ΓööΓöÇΓöÇ robots.txt
+Γö£ΓöÇΓöÇ src
+Γöé   Γö£ΓöÇΓöÇ App.css
+Γöé   Γö£ΓöÇΓöÇ App.tsx
+Γöé   Γö£ΓöÇΓöÇ assets
+Γöé   Γöé   Γö£ΓöÇΓöÇ hero-farm.jpg
+Γöé   Γöé   ΓööΓöÇΓöÇ leaf-scan.png
+Γöé   Γö£ΓöÇΓöÇ components
+Γöé   Γöé   Γö£ΓöÇΓöÇ Chatbot.tsx
+Γöé   Γöé   Γö£ΓöÇΓöÇ Footer.tsx
+Γöé   Γöé   Γö£ΓöÇΓöÇ NavLink.tsx
+Γöé   Γöé   Γö£ΓöÇΓöÇ Navbar.tsx
+Γöé   Γöé   ΓööΓöÇΓöÇ ui
+Γöé   Γöé       Γö£ΓöÇΓöÇ accordion.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ alert-dialog.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ alert.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ aspect-ratio.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ avatar.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ badge.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ breadcrumb.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ button.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ calendar.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ card.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ carousel.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ chart.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ checkbox.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ collapsible.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ command.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ context-menu.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ dialog.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ drawer.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ dropdown-menu.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ form.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ hover-card.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ input-otp.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ input.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ label.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ menubar.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ navigation-menu.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ pagination.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ popover.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ progress.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ radio-group.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ resizable.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ scroll-area.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ select.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ separator.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ sheet.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ sidebar.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ skeleton.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ slider.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ sonner.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ switch.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ table.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ tabs.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ textarea.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ toast.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ toaster.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ toggle-group.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ toggle.tsx
+Γöé   Γöé       Γö£ΓöÇΓöÇ tooltip.tsx
+Γöé   Γöé       ΓööΓöÇΓöÇ use-toast.ts
+Γöé   Γö£ΓöÇΓöÇ hooks
+Γöé   Γöé   Γö£ΓöÇΓöÇ use-mobile.tsx
+Γöé   Γöé   ΓööΓöÇΓöÇ use-toast.ts
+Γöé   Γö£ΓöÇΓöÇ index.css
+Γöé   Γö£ΓöÇΓöÇ lib
+Γöé   Γöé   ΓööΓöÇΓöÇ utils.ts
+Γöé   Γö£ΓöÇΓöÇ main.tsx
+Γöé   Γö£ΓöÇΓöÇ pages
+Γöé   Γöé   Γö£ΓöÇΓöÇ AboutPage.tsx
+Γöé   Γöé   Γö£ΓöÇΓöÇ DetectPage.tsx
+Γöé   Γöé   Γö£ΓöÇΓöÇ Index.tsx
+Γöé   Γöé   Γö£ΓöÇΓöÇ LandingPage.tsx
+Γöé   Γöé   ΓööΓöÇΓöÇ NotFound.tsx
+Γöé   Γö£ΓöÇΓöÇ test
+Γöé   Γöé   Γö£ΓöÇΓöÇ example.test.ts
+Γöé   Γöé   ΓööΓöÇΓöÇ setup.ts
+Γöé   ΓööΓöÇΓöÇ vite-env.d.ts
+Γö£ΓöÇΓöÇ tailwind.config.ts
+Γö£ΓöÇΓöÇ tsconfig.app.json
+Γö£ΓöÇΓöÇ tsconfig.json
+Γö£ΓöÇΓöÇ tsconfig.node.json
+Γö£ΓöÇΓöÇ vite.config.ts
+ΓööΓöÇΓöÇ vitest.config.ts
